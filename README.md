@@ -1,5 +1,7 @@
 # Uptime Sentinel — Monitor HTTP & Auditoría SSL
 
+
+![Uptime Sentinel Dashboard](./docs/preview.png)
 Panel de observabilidad Full-Stack construido con **Python (FastAPI)** y **React + TypeScript** para auditar en paralelo la disponibilidad HTTP, latencia de red y fecha de expiración de certificados TLS/SSL en servidores de producción.
 
 ## Características Técnicas
